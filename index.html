@@ -12,7 +12,7 @@
    PICTURE: the closed book, then open spreads with pen marks and stamps
    COLOUR/TYPE: black desk, aged paper, ink blue #1f3c88, rose #9c4a52; Special Elite + Inter Tight
    LAYOUT: sticky stage, leaves flip on scroll; stacked pages under 820px */
-:root{--desk:#0e0d0c;--paper:#e8e0cf;--paper2:#e4dccb;--ink:#14120f;--soft:#4b443c;--blue:#1f3c88;--rose:#9c4a52;--sage:#6f7c51;--grey:#a69c8e;--rule:#cfc5b2}
+:root{--desk:#0e0d0c;--paper:#e8e0cf;--paper2:#e4dccb;--ink:#14120f;--soft:#2f2a24;--blue:#1f3c88;--rose:#8a3640;--sage:#4f5a36;--grey:#5e554b;--rule:#cfc5b2}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 body{background:var(--desk);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
 .tw{font-family:"Special Elite","Courier New",monospace}
@@ -23,11 +23,11 @@ body{background:var(--desk);color:var(--ink);font:16px/1.55 "Inter Tight",system
 html{scroll-snap-type:y proximity}
 .snap{position:absolute;left:0;width:1px;height:100vh;scroll-snap-align:start;pointer-events:none}
 .tabs{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;display:flex;gap:2px;font-family:"Special Elite",monospace;font-size:12px}
-.tabs button{all:unset;cursor:pointer;color:#a69c8e;padding:6px 9px 5px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s,background .2s;white-space:nowrap}
+.tabs button{all:unset;cursor:pointer;color:#cfc6b4;padding:6px 9px 5px;border-bottom:2px solid transparent;transition:color .2s,border-color .2s,background .2s;white-space:nowrap}
 .tabs button:hover{color:#e6dfcc}
 .tabs button[aria-current="true"]{color:#e6dfcc;border-bottom-color:#9c4a52}
 .tabs button:focus-visible{outline:1.5px solid #e6dfcc;outline-offset:2px}
-.tabs b{font-weight:400;color:#6d655b;margin-right:4px}
+.tabs b{font-weight:400;color:#9a8f80;margin-right:4px}
 .tabs button[aria-current="true"] b{color:#c9958f}
 .stage{position:sticky;top:0;height:100vh;display:flex;align-items:center;justify-content:center;perspective:2400px}
 .book{position:relative;width:min(1180px,94vw);aspect-ratio:1.5/1;max-height:76vh;margin-top:-4vh;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
@@ -47,13 +47,12 @@ html{scroll-snap-type:y proximity}
 .r .pg{border-radius:0 8px 8px 0;box-shadow:inset 22px 0 26px -22px rgba(60,40,20,.45)}
 .l .pg{border-radius:8px 0 0 8px;box-shadow:inset -22px 0 26px -22px rgba(60,40,20,.45)}
 .dots{background-image:radial-gradient(120% 90% at 50% 45%,transparent 55%,rgba(120,95,60,.16) 100%),radial-gradient(circle,rgba(70,60,45,.2) .8px,transparent 1.1px),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .26 0 0 0 0 .2 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:auto,18px 18px,auto}
-.lab{filter:url(#ink);font-family:"Special Elite",monospace;font-size:11.5px;letter-spacing:.06em;color:var(--soft)}
+.lab{font-family:"Special Elite",monospace;font-size:11.5px;letter-spacing:.06em;color:var(--soft)}
 h1,h2{font-family:"Inter Tight",sans-serif;font-weight:500;letter-spacing:-.02em;line-height:1.04;text-wrap:balance}
 h1,h2{filter:url(#ink)}
 h1{font-size:clamp(26px,3.3vw,44px);margin:.5em 0 .45em}
 h2{font-size:clamp(22px,2.5vw,34px);margin:.45em 0 .5em}
-.ring{position:relative;display:inline-block}
-.ring svg{position:absolute;left:-6%;top:-18%;width:112%;height:136%;overflow:visible;pointer-events:none}
+
 .pg p{font-size:clamp(13px,1.15vw,15.5px);color:#2a2823;max-width:34em;margin-bottom:.7em}
 .pen{font-family:"Special Elite",monospace;color:var(--blue);font-size:clamp(12px,1.05vw,14px)}
 .foot{margin-top:auto;display:flex;justify-content:space-between;align-items:end}
@@ -123,7 +122,7 @@ td:first-child{font-family:"Special Elite",monospace;color:var(--soft);white-spa
 [data-legend]{cursor:pointer}
 .steps{list-style:none;margin:6px 0 0;padding:0;counter-reset:st}
 .steps li{counter-increment:st;position:relative;padding:7px 0 7px 34px;border-top:1px dashed var(--rule);font-size:clamp(12.5px,1.05vw,14.5px)}
-.steps li::before{content:counter(st);position:absolute;left:0;top:6px;width:22px;height:22px;border:1.4px solid var(--blue);border-radius:50%;color:var(--blue);font-family:"Special Elite",monospace;font-size:12px;display:grid;place-items:center}
+.steps li::before{content:counter(st);position:absolute;left:0;top:6px;width:22px;height:22px;color:var(--blue);font-weight:700;font-family:"Special Elite",monospace;font-size:12px;display:grid;place-items:center}
 .mini{width:100%;font-size:clamp(10.5px,.9vw,12.5px);margin-top:6px}
 .mini th{font-family:"Special Elite",monospace;font-weight:400;color:var(--soft);text-align:right;padding:8px 10px 6px;border-bottom:1.5px solid var(--ink)}
 .mini th:first-child,.mini td:first-child{text-align:left}
@@ -192,14 +191,26 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
 .sticker.img.white{filter:drop-shadow(2px 0 0 #fbf8f1) drop-shadow(-2px 0 0 #fbf8f1) drop-shadow(0 2px 0 #fbf8f1) drop-shadow(0 -2px 0 #fbf8f1) drop-shadow(0 3px 2px rgba(50,30,15,.3)) drop-shadow(0 9px 10px rgba(50,30,15,.16))}
 @media (max-width:820px){.face .sticker{display:none!important}.card.sealed .swipe{margin-top:34px}}
 .scrap .star{filter:saturate(.75) brightness(.72) contrast(1.05) drop-shadow(0 2px 2px rgba(40,10,12,.35))}
+
+.cvtitle{text-shadow:0 1px 2px rgba(20,4,6,.9),0 0 10px rgba(40,8,12,.8)!important;color:#fbf4e6!important}
+.cvtitle .sub{font-family:"IM Fell English",Georgia,serif!important;font-style:italic;font-size:clamp(13px,1.25vw,17px)!important;opacity:1!important}
+.cvtitle .by{font-size:clamp(11px,1vw,13px)!important}.cvtitle .small{font-size:clamp(11px,.95vw,12.5px)!important}
+.cvtitle .by,.cvtitle .small{opacity:1!important;color:#f3e6cf!important}
+.pg p,.pg li,.pg td{color:#1e1a16}
+.hint{opacity:.95}
+
+.pg h1,.pg h2,.pg h3,.pg p,.pg li,.lab,.note,.pg .num,.stat,.big,.mini,.steps,.toc{filter:url(#ink)}
+.pg{isolation:isolate}
+.pg::after{content:"";position:absolute;inset:0;background:var(--paperimg,none) center/cover;mix-blend-mode:multiply;opacity:.32;pointer-events:none;z-index:5;border-radius:inherit}
+.cvtitle .sub{font-family:"Pinyon Script",cursive!important;font-style:normal!important;font-size:clamp(17px,1.7vw,23px)!important}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <filter id="ink" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.1" result="d"/><feGaussianBlur in="d" stdDeviation=".18"/></filter>
+ <filter id="ink" x="-3%" y="-6%" width="106%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".25" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="1" seed="8" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.2 0 0 0 .38" result="ma"/><feComposite in="b" in2="ma" operator="in"/></filter>
  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter>
  <symbol id="sprig-unused" viewBox="-2 -28 32 30"><path d="M0 0 C6 -10 14 -16 24 -20 M8 -6 C6 -12 7 -17 10 -21 M15 -12 C17 -17 21 -19 25 -20" stroke="#8a946a" stroke-width="1" fill="none"/><ellipse cx="10" cy="-22" rx="2.4" ry="1.3" fill="#9aa57a" transform="rotate(-40 10 -22)"/><ellipse cx="18" cy="-16" rx="2.4" ry="1.3" fill="#9aa57a" transform="rotate(20 18 -16)"/><circle cx="25" cy="-21" r="3.4" fill="#b7787c"/><circle cx="23.5" cy="-22" r="1.8" fill="#9c4a52" opacity=".7"/><circle cx="4" cy="-9" r="2.2" fill="#c98d8f"/></symbol>
- <symbol id="ellipse" viewBox="0 0 200 60" preserveAspectRatio="none"><path d="M12 34 C10 12 70 4 112 6 C170 9 196 22 190 36 C184 52 120 58 70 55 C30 52 6 44 14 28 C20 18 60 10 96 9" fill="none" stroke="#1f3c88" stroke-width="2" stroke-linecap="round"/></symbol>
+ 
 
  <symbol id="goldseal" viewBox="0 0 120 120"><defs><radialGradient id="gw" cx="38%" cy="32%" r="80%"><stop offset="0" stop-color="#f4e1b0"/><stop offset=".5" stop-color="#d4b06d"/><stop offset="1" stop-color="#9c7735"/></radialGradient><radialGradient id="gi" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#e2c58a"/><stop offset="1" stop-color="#b8924d"/></radialGradient></defs>
   <path d="M60 4c14 0 22 4 32 11 9 7 17 13 20 25 4 11 4 20 1 31-2 11-6 18-14 26-9 8-17 12-29 14-11 2-20 0-31-4C27 103 18 96 12 85 6 75 4 66 5 54 6 42 10 33 18 24 27 14 41 4 60 4z" fill="url(#gw)"/>
@@ -306,7 +317,7 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
 </div>
 
 <div data-p="1L"><div class="pg"><div class="lab">01 / The question</div>
- <h1>Five-star reviews are about <span class="ring">a person.<svg aria-hidden="true"><use href="#ellipse"/></svg></span> One-star reviews are about being dismissed.</h1>
+ <h1>Five-star reviews are about a person. One-star reviews are about being dismissed.</h1>
  <p>Which service behaviors are simply <i>expected</i> in a luxury jewelry boutique, and which ones do clients go home and write about?</p>
  <p class="pen">→ field notes from 796 public reviews</p>
  <div class="lab" style="margin-top:10px">Contents</div>
@@ -349,7 +360,7 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
  <div class="foot"><span></span><span class="num">4</span></div></div></div>
 
 <div data-p="3L"><div class="pg"><div class="lab">03 / Delight has a name</div>
- <h2>The five-star visit is remembered as <span class="ring">someone<svg aria-hidden="true"><use href="#ellipse"/></svg></span></h2>
+ <h2>The five-star visit is remembered as someone</h2>
  <div class="big"><div><b class="sage">58%</b><span>of 5★ reviews name a specific advisor</span></div><div><b>16–21%</b><span>at every other star rating</span></div></div>
  <p>Only 12% of five-star reviews praise service in general terms without saying what happened.</p>
  <p>Named reviews also run longer. At matched length (25–60 words) they cover just as many behaviors per 100 words, so the extra detail is mostly length. One real difference: they praise <b>product knowledge</b> more often (29% vs 13%).</p>
@@ -362,7 +373,7 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
  <div class="foot"><span></span><span class="num">6</span></div></div></div>
 
 <div data-p="4L"><div class="pg"><div class="sticker white img st-embroid" style="left:7%;bottom:8%;width:21%;aspect-ratio:1;transform:rotate(10deg)" aria-hidden="true"></div><div class="lab">04 / Disappointment has a look</div>
- <h2>Clients rarely complain about being sold to. They complain about not being <span class="ring">served.<svg aria-hidden="true"><use href="#ellipse"/></svg></span></h2>
+ <h2>Clients rarely complain about being sold to. They complain about not being served.</h2>
  <div class="big"><div><b class="rose">44%</b><span>of 1–2★ reviews describe feeling judged or brushed off</span></div><div><b>5.5%</b><span>of those 109 mention pushy selling (6 reviews)</span></div></div>
  <p>No other behavior appears in more low-star reviews. Read closely, these 109 reviews describe being overlooked far more often than being pressured.</p>
  <div class="foot"><span></span><span class="num">7</span></div></div></div>
@@ -381,7 +392,7 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
  <div class="foot"><span></span><span class="num">8</span></div></div></div>
 
 <div data-p="5L"><div class="pg"><div class="sticker white img st-sepia" style="right:7%;bottom:8%;width:24%;aspect-ratio:1;transform:rotate(-12deg)" aria-hidden="true"></div><div class="lab">05 / The second visit</div>
- <h2>After-sales is where praise is <span class="ring">rarest<svg aria-hidden="true"><use href="#ellipse"/></svg></span></h2>
+ <h2>After-sales is where praise is rarest</h2>
  <div class="big"><div><b class="rose">64%</b><span>of the 120 reviews about repairs, cleaning, returns or pick-ups are negative</span></div><div><b>7% · 28%</b><span>praised in 5★ ·<br>blamed in <span style="white-space:nowrap;display:inline;margin:0">1–2★</span></span></div></div>
  <p>It echoes section 04: some clients who came in for service rather than a purchase describe feeling overlooked (see the example on p. 8).</p>
  <p class="note">Every stage in the chart is a hand-off between client and store. Each one can become something a store team observes. <button class="jump" data-go="6">See the checklist, p. 11 →</button></p>
@@ -392,7 +403,7 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
  <div class="foot"><span></span><span class="num">10</span></div></div></div>
 
 <div data-p="6L"><div class="pg"><div class="lab">06 / What a store team could check</div>
- <h2>Five behaviors a store team can <span class="ring">observe<svg aria-hidden="true"><use href="#ellipse"/></svg></span></h2>
+ <h2>Five behaviors a store team can observe</h2>
  <table class="mini check">
   <tr><td>No judgment</td><td style="white-space:normal;text-align:left">Every client is greeted and offered to try on pieces, whatever their look or stated budget.</td></tr>
   <tr><td>Greeting &amp; wait</td><td style="white-space:normal;text-align:left">Acknowledged within minutes; a wait time is named if the floor is busy.</td></tr>
@@ -447,7 +458,7 @@ spreads.forEach(([f,b],i)=>{const lf=document.createElement('div');lf.className=
 const ns='http://www.w3.org/2000/svg',el=(t,a,p)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);p&&p.appendChild(e);return e},
  tx=(p,x,y,s,a={})=>{const e=el('text',Object.assign({x,y,'font-size':12,fill:'#3a352e'},a),p);e.textContent=s;return e};
 const mq=matchMedia('(max-width:820px)');
-const ROSE='#9c4a52',SAGE='#6f7c51',GREY='#a69c8e';
+const ROSE='#9c4a52',SAGE='#6f7c51',GREY='#6f665b';
 
 
 /* v7 textures */
@@ -496,7 +507,7 @@ const NS='http://www.w3.org/2000/svg',mk=(t,a,p)=>{const e=document.createElemen
  for(let i=0;i<=40;i++){mk('circle',{cx:32+236*i/40,cy:42,r:.9,fill:C},g);mk('circle',{cx:32+236*i/40,cy:368,r:.9,fill:C},g)}
  for(let i=0;i<=56;i++){mk('circle',{cx:38,cy:36+338*i/56,r:.9,fill:C},g);mk('circle',{cx:262,cy:36+338*i/56,r:.9,fill:C},g)}
  // oval cartouche
- mk('ellipse',{cx:150,cy:205,rx:92,ry:122,fill:'none',stroke:C,'stroke-width':2.2},g);mk('ellipse',{cx:150,cy:205,rx:86,ry:116,fill:'none',stroke:C,'stroke-width':.8},g);
+ s.insertBefore(mk('ellipse',{cx:150,cy:205,rx:91,ry:121,fill:'#4a1519',opacity:.78},s),g);mk('ellipse',{cx:150,cy:205,rx:92,ry:122,fill:'none',stroke:C,'stroke-width':2.2},g);mk('ellipse',{cx:150,cy:205,rx:86,ry:116,fill:'none',stroke:C,'stroke-width':.8},g);
  for(let i=0;i<64;i++){const a=i/64*6.283;mk('circle',{cx:150+97*Math.cos(a),cy:205+127*Math.sin(a),r:1.1,fill:C},g)}
  // scroll motif helper
  const scroll=(tx,ty,sx,sy)=>{const q=mk('g',{transform:`translate(${tx} ${ty}) scale(${sx} ${sy})`},g);
@@ -545,8 +556,8 @@ const NS='http://www.w3.org/2000/svg',mk=(t,a,p)=>{const e=document.createElemen
 const B=[['Greeting & wait',.188,.155,.219,.309,.255,.356],['Dismissed (no judgment)',.111,.081,.142,.443,.378,.502,'h'],['Listening & patience',.233,.196,.268,.187,.14,.234],['Expertise & product story',.206,.168,.241,.057,.033,.084],['Personalization',.124,.088,.167,.028,.011,.05],['Advisor named',.584,.521,.642,.138,.089,.197,'d'],['Hospitality',.101,.073,.129,.037,.014,.067],['Follow-up',.076,.051,.099,.126,.085,.176],['After-sales',.074,.047,.1,.28,.215,.346,'h'],['Availability',.113,.084,.143,.175,.117,.238]];
 const AVX=.181,AVY=.178,EXP={'Listening & patience':1,'Hospitality':1};
 function drawMap(){const s=document.getElementById('map');s.textContent='';const L=50,R=545,Tp=14,Bt=380,X=v=>L+v/.65*(R-L),Y=v=>Bt-v/.55*(Bt-Tp);
- for(let v=0;v<=.601;v+=.1){el('line',{x1:X(v),x2:X(v),y1:Tp,y2:Bt,stroke:'#ddd5c4'},s);tx(s,X(v),Bt+17,Math.round(v*100)+'%',{'text-anchor':'middle',fill:'#6d655b'})}
- for(let v=0;v<=.501;v+=.1){el('line',{x1:L,x2:R,y1:Y(v),y2:Y(v),stroke:'#ddd5c4'},s);tx(s,L-7,Y(v)+4,Math.round(v*100)+'%',{'text-anchor':'end',fill:'#6d655b'})}
+ for(let v=0;v<=.601;v+=.1){el('line',{x1:X(v),x2:X(v),y1:Tp,y2:Bt,stroke:'#ddd5c4'},s);tx(s,X(v),Bt+17,Math.round(v*100)+'%',{'text-anchor':'middle',fill:'#4a433b'})}
+ for(let v=0;v<=.501;v+=.1){el('line',{x1:L,x2:R,y1:Y(v),y2:Y(v),stroke:'#ddd5c4'},s);tx(s,L-7,Y(v)+4,Math.round(v*100)+'%',{'text-anchor':'end',fill:'#4a433b'})}
  el('line',{x1:X(AVX),x2:X(AVX),y1:Tp,y2:Bt,stroke:'#8a8072','stroke-dasharray':'4 4'},s);el('line',{x1:L,x2:R,y1:Y(AVY),y2:Y(AVY),stroke:'#8a8072','stroke-dasharray':'4 4'},s);
  tx(s,(L+R)/2,Bt+40,'Praised in 5★ reviews →',{'text-anchor':'middle','font-weight':600,'font-size':12.5,fill:'#14120f'});tx(s,13,(Tp+Bt)/2,'Blamed in 1–2★ reviews →',{'text-anchor':'middle','font-weight':600,'font-size':12.5,fill:'#14120f',transform:`rotate(-90 13 ${(Tp+Bt)/2})`});
  const q1=tx(s,L+8,Tp+15,'MUST-HAVES ↖',{'font-weight':600,fill:ROSE,'letter-spacing':'.08em','data-legend':'must',tabindex:0});
@@ -559,7 +570,7 @@ function drawMap(){const s=document.getElementById('map');s.textContent='';const
   const o=off[i];tx(gg,X(d[1])+o[0],Y(d[4])+o[1],d[0],{'font-size':d[7]?13:12,'font-weight':d[7]?600:400,'text-anchor':o[2]||'start',fill:d[7]?'#14120f':'#564e45'})});}
 const LAD=[['5★',[.124,.117,.175,.584],515],['4★',[.208,.083,.5,.208],24],['3★',[0,.091,.727,.182],11],['2★',[.051,.026,.718,.205],39],['1★',[.034,.082,.725,.159],207]],LCOL=['#e4dccb','#c4b89f','#8f9a6e','#55613b'],LNAME=['no service','general only','specific behavior','specific + named advisor'];
 function drawLadder(n){const s=document.getElementById('ladder');s.textContent='';const L=n?34:44,W=n?262:432,VW=n?340:540;
- LAD.forEach((r,i)=>{const y=12+i*44;tx(s,L-8,y+18,r[0],{'text-anchor':'end','font-size':13,fill:'#14120f'});let x=L;r[1].forEach((v,j)=>{const g=el('g',{'data-g':'1','data-col':j,'data-tip':`<b>${r[0]} reviews</b> · ${LNAME[j]}<br>${Math.round(v*1000)/10}% of n=${r[2]}`},s);el('rect',{x,y,width:W*v,height:28,fill:LCOL[j],stroke:'#f3eee2','stroke-width':.8},g);if(v>(n?.13:.09))tx(g,x+W*v/2,y+18.5,Math.round(v*100)+'%',{'text-anchor':'middle',fill:j>1?'#fff':'#2a2823','font-weight':j==3?600:400});x+=W*v});tx(s,L+W+6,y+18,'n='+r[2],{fill:'#6d655b'})});
+ LAD.forEach((r,i)=>{const y=12+i*44;tx(s,L-8,y+18,r[0],{'text-anchor':'end','font-size':13,fill:'#14120f'});let x=L;r[1].forEach((v,j)=>{const g=el('g',{'data-g':'1','data-col':j,'data-tip':`<b>${r[0]} reviews</b> · ${LNAME[j]}<br>${Math.round(v*1000)/10}% of n=${r[2]}`},s);el('rect',{x,y,width:W*v,height:28,fill:LCOL[j],stroke:'#f3eee2','stroke-width':.8},g);if(v>(n?.13:.09))tx(g,x+W*v/2,y+18.5,Math.round(v*100)+'%',{'text-anchor':'middle',fill:j>1?'#fff':'#2a2823','font-weight':j==3?600:400});x+=W*v});tx(s,L+W+6,y+18,'n='+r[2],{fill:'#4a433b'})});
  const ly=12+5*44+10;LNAME.forEach((t,j)=>{const x=n?L+(j%2)*150:L+[0,92,190,316][j],yy=n?ly+Math.floor(j/2)*20:ly,g=el('g',{'data-legend':'col'+j,tabindex:0},s);el('rect',{x,y:yy,width:12,height:12,fill:LCOL[j],stroke:'#b9ae99','stroke-width':.6},g);tx(g,x+17,yy+10.5,t)});
  s.setAttribute('viewBox',`0 0 ${VW} ${n?ly+42:ly+20}`);}
 function bars(id,data,max,hot,n){const s=document.getElementById(id);s.textContent='';const L=n?0:200,W=n?270:270,step=n?52:44,VW=n?340:530;
