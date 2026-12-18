@@ -12,7 +12,7 @@
    PICTURE: the closed book, then open spreads with pen marks and stamps
    COLOUR/TYPE: black desk, aged paper, ink blue #1f3c88, rose #9c4a52; Special Elite + Inter Tight
    LAYOUT: sticky stage, leaves flip on scroll; stacked pages under 820px */
-:root{--desk:#0e0d0c;--paper:#e8e0cf;--paper2:#e4dccb;--ink:#14120f;--soft:#2f2a24;--blue:#1f3c88;--rose:#8a3640;--sage:#4f5a36;--grey:#5e554b;--rule:#cfc5b2}
+:root{--desk:#0e0d0c;--paper:#e8e0cf;--paper2:#e4dccb;--ink:#0e0c0a;--soft:#1d1915;--blue:#1f3c88;--rose:#8a3640;--sage:#4f5a36;--grey:#3f382f;--rule:#cfc5b2}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
 body{background:var(--desk);color:var(--ink);font:16px/1.55 "Inter Tight",system-ui,sans-serif;overflow-x:clip}
 .tw{font-family:"Special Elite","Courier New",monospace}
@@ -201,13 +201,13 @@ table,.mini{background:#f4efe4 var(--cardimg,none) center/cover}
 
 .pg h1,.pg h2,.pg h3,.pg p,.pg li,.lab,.note,.pg .num,.stat,.big,.mini,.steps,.toc{filter:url(#ink)}
 .pg{isolation:isolate}
-.pg::after{content:"";position:absolute;inset:0;background:var(--paperimg,none) center/cover;mix-blend-mode:multiply;opacity:.32;pointer-events:none;z-index:5;border-radius:inherit}
+.pg::after{content:"";position:absolute;inset:0;background:var(--paperimg,none) center/cover;mix-blend-mode:multiply;opacity:.2;pointer-events:none;z-index:5;border-radius:inherit}
 .cvtitle .sub{font-family:"Pinyon Script",cursive!important;font-style:normal!important;font-size:clamp(17px,1.7vw,23px)!important}
 </style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <filter id="ink" x="-3%" y="-6%" width="106%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".25" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="1" seed="8" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1.2 0 0 0 .38" result="ma"/><feComposite in="b" in2="ma" operator="in"/></filter>
+ <filter id="ink" x="-3%" y="-6%" width="106%" height="112%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="1" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="d"/><feGaussianBlur in="d" stdDeviation=".25" result="b"/><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="1" seed="8" result="m"/><feColorMatrix in="m" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  .6 0 0 0 .78" result="ma"/><feComposite in="b" in2="ma" operator="in"/></filter>
  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.6"/></filter>
  <symbol id="sprig-unused" viewBox="-2 -28 32 30"><path d="M0 0 C6 -10 14 -16 24 -20 M8 -6 C6 -12 7 -17 10 -21 M15 -12 C17 -17 21 -19 25 -20" stroke="#8a946a" stroke-width="1" fill="none"/><ellipse cx="10" cy="-22" rx="2.4" ry="1.3" fill="#9aa57a" transform="rotate(-40 10 -22)"/><ellipse cx="18" cy="-16" rx="2.4" ry="1.3" fill="#9aa57a" transform="rotate(20 18 -16)"/><circle cx="25" cy="-21" r="3.4" fill="#b7787c"/><circle cx="23.5" cy="-22" r="1.8" fill="#9c4a52" opacity=".7"/><circle cx="4" cy="-9" r="2.2" fill="#c98d8f"/></symbol>
  
